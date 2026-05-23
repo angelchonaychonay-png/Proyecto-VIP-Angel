@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mi Proyecto de Vida</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    body {
+      background: linear-gradient(to bottom, #0077b6, #90e0ef);
+      color: white;
+      overflow-x: hidden;
+      min-height: 100vh;
+      position: relative;
+    }
+
+    .ocean {
+      position: fixed;
+      width: 100%;
+      height: 100%;
+      overflow: hidden;
+      z-index: -1;
+    }
+
+    .bubble {
+      position: absolute;
+      bottom: -100px;
+      background: rgba(255, 255, 255, 0.4);
+      border-radius: 50%;
+      animation: rise linear infinite;
+    }
+
+    @keyframes rise {
+      from {
+        transform: translateY(0);
+        opacity: 1;
+      }
+
+      to {
+        transform: translateY(-120vh);
+        opacity: 0;
+      }
+    }
+
+    .fish {
+      position: absolute;
+      font-size: 2rem;
+      animation: swim linear infinite;
+    }
+
+    @keyframes swim {
+      from {
+        left: -10%;
+      }
+
+      to {
+        left: 110%;
+      }
+    }
+
+    header {
+      text-align: center;
+      padding: 40px 20px;
+      background: rgba(0, 0, 0, 0.2);
+      backdrop-filter: blur(5px);
+    }
+
+    header h1 {
+      font-size: 2.5rem;
+      margin-bottom: 10px;
+    }
+
+    header p {
+      margin-top: 10px;
+      font-size: 1.1rem;
+    }
+
+    .container {
+      width: 95%;
+      max-width: 1200px;
+      margin: 40px auto;
+      background: rgba(255, 255, 255, 0.12);
+      padding: 25px;
+      border-radius: 20px;
+      backdrop-filter: blur(8px);
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+    }
+
+    h2 {
+      text-align: center;
+      margin-bottom: 25px;
+      font-size: 2rem;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      overflow: hidden;
+      border-radius: 15px;
+    }
+
+    th,
+    td {
+      border: 1px solid rgba(255, 255, 255, 0.3);
+      padding: 15px;
+      vertical-align: top;
+      line-height: 1.6;
+    }
+
+    th {
+      background: rgba(0, 0, 0, 0.3);
+      font-size: 1.1rem;
+    }
+
+    td {
+      background: rgba(255, 255, 255, 0.08);
+    }
+
+    .row-title {
+      font-weight: bold;
+      background: rgba(0, 0, 0, 0.25);
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      margin-top: 30px;
+      background: rgba(0, 0, 0, 0.2);
+      font-size: 0.95rem;
+    }
+
+    @media (max-width: 768px) {
+      header h1 {
+        font-size: 1.8rem;
+      }
+
+      .container {
+        padding: 15px;
+      }
+
+      table,
+      thead,
+      tbody,
+      th,
+      td,
+      tr {
+        display: block;
+      }
+
+      th {
+        text-align: center;
+      }
+
+      tr {
+        margin-bottom: 20px;
+      }
+
+      td {
+        border-top: none;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="ocean">
+    <div class="bubble" style="width:20px;height:20px;left:10%;animation-duration:10s;"></div>
+    <div class="bubble" style="width:30px;height:30px;left:30%;animation-duration:15s;"></div>
+    <div class="bubble" style="width:15px;height:15px;left:50%;animation-duration:9s;"></div>
+    <div class="bubble" style="width:25px;height:25px;left:70%;animation-duration:13s;"></div>
+    <div class="bubble" style="width:18px;height:18px;left:90%;animation-duration:11s;"></div>
+
+    <div class="fish" style="top:20%;animation-duration:18s;">🐠</div>
+    <div class="fish" style="top:50%;animation-duration:24s;">🐟</div>
+    <div class="fish" style="top:75%;animation-duration:20s;">🐡</div>
+  </div>
+
+  <header>
+    <h1>🌊 Estrategias para mi Proyecto de Vida</h1>
+    <p>Planificando mi futuro con metas, disciplina y motivación.</p>
+    <p><strong>Mi Proyecto de Vida Personal</strong></p>
+  </header>
+
+  <div class="container">
+    <h2>📘 Estrategias</h2>
+
+    <table>
+      <tr>
+        <th>Objetivos</th>
+        <th>⏳ A Corto Plazo</th>
+        <th>🌊 A Mediano Plazo</th>
+        <th>🐚 A Largo Plazo</th>
+      </tr>
+
+      <tr>
+        <td class="row-title">✨ Para alcanzar mis metas</td>
+        <td>
+          • Estudiar diariamente y repasar lo aprendido.<br>
+          • Hacer un plan de estudio semanal.<br>
+          • Practicar programación al menos 1 hora diaria.<br>
+          • Organizar mi tiempo entre clases, tareas y proyectos.
+        </td>
+
+        <td>
+          • Aprender sobre liderazgo y comunicación.<br>
+          • Aplicar lo aprendido en proyectos reales.<br>
+          • Asistir a eventos, conferencias y seminarios.
+        </td>
+
+        <td>
+          • Graduarme profesionalmente de la carrera de Administración de Empresas.<br>
+          • Tener estabilidad económica.<br>
+          • Cumplir mis sueños personales.<br>
+          • Invertir en mi desarrollo profesional: cursos y certificaciones.<br>
+          • Buscar empleo en empresas reconocidas.
+        </td>
+      </tr>
+
+      <tr>
+        <td class="row-title">🚧 Para vencer los obstáculos</td>
+
+        <td>
+          • Evitar distracciones en redes sociales mientras estudio.<br>
+          • Mejorar mi seguridad al hablar en público practicando exposiciones.<br>
+          • Ser más disciplinado con horarios y tareas.
+        </td>
+
+        <td>
+          • Aprender de los errores.<br>
+          • Ser constante y disciplinado.<br>
+          • No compararme con otros y enfocarme en mi progreso.<br>
+          • Tener perseverancia aunque existan dificultades.<br>
+          • Aprender a controlar el estrés académico.
+        </td>
+
+        <td>
+          • Superar cualquier dificultad.<br>
+          • Mantener una mentalidad positiva ante los problemas.<br>
+          • Mejorar constantemente mis habilidades profesionales.
+        </td>
+      </tr>
+
+      <tr>
+        <td class="row-title">💡 Para vencer los problemas</td>
+
+        <td>
+          • Pensar antes de actuar.<br>
+          • Si tengo dificultades económicas, buscar cursos gratuitos.<br>
+          • Si me atraso en tareas, hacer un horario semanal y priorizar actividades.
+        </td>
+
+        <td>
+          • Tomar decisiones responsables.<br>
+          • Ahorrar dinero para continuar mis estudios.<br>
+          • Mantener el equilibrio entre estudio, trabajo y vida personal.<br>
+          • Analizar los problemas y buscar soluciones viables.
+        </td>
+
+        <td>
+          • Crear un fondo de ahorros para emergencias.<br>
+          • Pedir consejos a profesionales con experiencia.<br>
+          • Evaluar las opciones y tomar decisiones informadas.
+        </td>
+      </tr>
+    </table>
+  </div>
+
+  <footer>
+    Mi Proyecto de Vida | Ángel Esaú Fuentes Chonay
+  </footer>
+
+</body>
+</html>
